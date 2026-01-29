@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* 🌗 TOKENS DE COR */
+@theme {
+  --color-bg: #f3efe7;
+  --color-card: #ffffff;
+  --color-text: #2f3633;
+  --color-text-secondary: #829585;
+   --animation-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --color-accent: #00acee;
+  --color-accent-hover: #0095bd;
+}
+
+/* DARK MODE */
+.dark {
+  --color-bg: #101527;
+  --color-card: #1a1f35;
+  --color-text: #f3efe7;
+  --color-text-secondary: #c5cdda;
+}
+
